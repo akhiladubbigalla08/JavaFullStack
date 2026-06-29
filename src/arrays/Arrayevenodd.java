@@ -6,6 +6,7 @@ public class Arrayevenodd {
         int evensum = 0;
         int oddsum = 0;
         int j = 0;
+        //k
         for (int i = 0; i < arr.length; i++) {
             if (arr[i] % 2 == 0) {
                 int temp = arr[i];
